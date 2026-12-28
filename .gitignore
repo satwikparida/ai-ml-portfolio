@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Datasets and generated files: keep these out of the public repo
+data/
+**/notebooks/*.csv
+**/notebooks/*.xlsx
+**/notebooks/*.dot
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
